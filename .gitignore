@@ -1,0 +1,32 @@
+# Áudio temporário e ficheiros gerados
+*.wav
+*.mp3
+*.ogg
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Python / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Jupyter / Google Colab
+.ipynb_checkpoints/
+
+# Editores / Sistema operativo
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
